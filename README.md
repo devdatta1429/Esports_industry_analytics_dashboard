@@ -1,15 +1,3 @@
-#
-#
-#
-#
-#
-#
-#
-#
-#
-
-
-
 # 🎮 Esports Industry Analytics Dashboard
 
 An interactive **Power BI** dashboard analyzing global esports industry data — prize money, player participation, tournament activity, and genre performance across 666+ games from 1981 to 2025.
